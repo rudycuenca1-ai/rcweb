@@ -1,0 +1,58 @@
+.main-banner{
+      background: radial-gradient(79.93% 251.58% at 23.18% 73.07%, #0142a0 0, #0f133a 44.41%, #101034 56.43%, #141034 69.58%, #301436 100%, #411958 0);
+      color: white;  
+      padding: 50px;
+}
+
+@media (min-width: 1024px) {
+    .grid-container {
+       display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 1260px;
+        margin: auto;
+        gap: 14rem;
+    }
+}
+
+.title {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.title1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    background-color: #101034;
+    color: #ffffffff;
+}
+
+@media (min-width: 1024px){
+    .title{
+        font-size: 2.5rem;
+    }
+}
+
+
+.line-2 {
+    color: orange;
+}
+
+.description {
+    font-weight: 400;
+    font-size: 0.8rem;
+}
+
+@media (min-midth: 1024px){
+    .content {
+        padding-top: 3rem;
+    }
+}
+
+.s-center {
+    text-align: center;
+}
+
+@media screen and (min-width: 1024px) {
+    .s-center {
+        text-align: left;
+    }
+}
